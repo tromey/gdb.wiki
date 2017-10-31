@@ -32,18 +32,6 @@ Make CLI user commands use reference-counted command lists.  I think there's som
 
 Remove some deprecated value APIs, but mostly really just by renaming them and turning them into a slightly more acceptable form.  It's not clear this is really a good direction.
 
-### constify-with-some-hacks
-
-Attempt to constify CLI commands.  I've extracted many patches from this branch and pushed them in.  What remains is really ugly!  Really, really ugly, as in, "merge failures accidentally in commits then patched up later" ugly.  But you can at least see how to get to the end result, more or less.  It's incomplete but does have a list of const issues in README.archer.
-
-### cxx-conversion-attempt
-
-An attempt to convert gdb to C++.  Much of this was done using automated scripts, which are in
-
-    git@github.com:tromey/gdb-refactoring-scripts.git
-
-This isn't complete but is a pretty decent stab at the change.  I never got to the one part I was actually interested in writing, which was automating the `TRY_CATCH` conversion.
-
 ### frame-cache-change
 
 An attempt to move the frame cache to the address space.
