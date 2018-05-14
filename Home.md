@@ -192,10 +192,3 @@ Not sure if the patch is complete.
 
 ### yacc-dash-p
 Use `yacc -p` instead of the current hacks.  Surprisingly tricky to make this work.
-
-### zap-block-found
-
-`block_found` is a horror and should be destroyed.  This patch attempts to do so, though I was never sure it was correct.  Now I'm not even sure the branch is complete.
-
-Perhaps nowadays `block_found` could be pushed into `struct field_of_this_result`.
-
